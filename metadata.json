@@ -1,0 +1,6 @@
+{
+  "name": "Mercedes-Benz Online",
+  "description": "Nền tảng mua sắm ô tô Mercedes-Benz trực tuyến với Trợ lý ảo AI Chatbot và mô phỏng tự động hóa quy trình n8n.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
